@@ -1,0 +1,24 @@
+{
+    "qaza": {
+        "Fajr": 0,
+        "Dhuhr": 0,
+        "Asr": 0,
+        "Maghrib": 0,
+        "Isha": 0
+    },
+    "streak": 0,
+    "tasbih": 49,
+    "timings": {
+        "Fajr": "05:25",
+        "Dhuhr": "13:07",
+        "Asr": "16:43",
+        "Maghrib": "19:32",
+        "Isha": "20:49"
+    },
+    "last_city": "Bullrun",
+    "last_country": "USA",
+    "last_update": "2026-04-04 19:16",
+    "notifications": true,
+    "reminder_minutes": 4,
+    "time_format": "12h"
+}

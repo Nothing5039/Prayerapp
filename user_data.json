@@ -1,0 +1,21 @@
+{
+    "last_sync": "07:50 PM",
+    "timings": {
+        "Fajr": "05:37",
+        "Dhuhr": "13:13",
+        "Asr": "16:48",
+        "Maghrib": "19:36",
+        "Isha": "20:51"
+    },
+    "qaza": {
+        "Fajr": 0,
+        "Dhuhr": 0,
+        "Asr": 0,
+        "Maghrib": 0,
+        "Isha": 0
+    },
+    "settings": {
+        "city": "Bull Run",
+        "country": "USA"
+    }
+}
